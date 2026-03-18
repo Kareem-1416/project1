@@ -3,18 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Login</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+        }
+        form {
+            margin-top: 50px;
+        }
+        input {
+            padding: 8px;
+            margin: 10px;
+            width: 200px;
+        }
+    </style>
 </head>
 <body>
-    <h1>Login</h1>
-    <form action="./profile.html">
-    <label for="">
-        <input type="email">
-    </label><br>
-    <label for="">
-        <input type="text">
-    </label><br>
-    <input type="submit" value="Login" >
+
+    <h1>Login Page</h1>
+
+    <form action="profile.html">
+        <label>Email:</label><br>
+        <input type="email" required><br>
+
+        <label>Password:</label><br>
+        <input type="password" required><br>
+
+        <input type="submit" value="Login">
     </form>
+
 </body>
 </html>
